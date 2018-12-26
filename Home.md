@@ -1,1 +1,1 @@
-Welcome to the abra-idea-plugin wiki!
+Welcome to the qupla-idea-plugin wiki!
